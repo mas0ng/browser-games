@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Browser Games · mas0ng.com</title>
+<meta name="description" content="Six games that run in your browser. No downloads and no accounts. Made by mas0ng.com.">
+<meta property="og:title" content="Browser Games by mas0ng.com">
+<meta property="og:description" content="Six games that run in your browser. No downloads and no accounts.">
+<meta property="og:image" content="https://mas0ng.github.io/browser-games/images/banner.jpg">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Inter;src:url(shared/inter-latin-wght.woff2) format("woff2");font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}
+:root{color-scheme:dark}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;font:16px/1.45 Inter,Arial,sans-serif;color:#fff;background:#131a33}
+header,main,footer{width:min(1240px,100%);margin:0 auto;padding-inline:clamp(16px,3vw,32px)}
+header{display:flex;align-items:end;justify-content:space-between;gap:24px;padding-block:30px 22px}
+h1{margin:0;font-size:clamp(34px,5vw,54px);font-weight:900;line-height:1;letter-spacing:-.035em}
+header p{margin:8px 0 0;color:#b9c3e6}
+header a{flex:none;padding:11px 18px;border-radius:12px;background:#ffcb2e;color:#1b1606;font-weight:800;text-decoration:none}
+header a:hover{background:#ffd95f}
+main{flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-content:start}
+.card{display:flex;flex-direction:column;overflow:hidden;border-radius:18px;background:#1e2747;color:inherit;text-decoration:none;transition:transform .16s,background .16s}
+.card:hover{transform:translateY(-4px);background:#28335c}
+a:focus-visible{outline:3px solid #ffcb2e;outline-offset:3px}
+.card img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.card div{flex:1;display:flex;flex-direction:column;padding:14px 18px 16px}
+h2{margin:0 0 4px;font-size:20px;font-weight:850}
+.card p{margin:0 0 12px;color:#c3cbea;font-size:14.5px}
+.card small{margin-top:auto;color:#ffcb2e;font-size:13px;font-weight:700}
+footer{padding-block:26px;color:#99a5cf;font-size:14px}
+footer a{color:#fff}
+@media (max-width:900px){main{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){main{grid-template-columns:1fr}header{align-items:start;flex-direction:column}}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Browser Games</h1><p>Six games that run right here. No downloads and no accounts.</p></div>
+  <a href="https://mas0ng.com">mas0ng.com</a>
+</header>
+<main>
+  <a class="card" href="kart-rush/"><img src="images/kart-rush/1-cover.jpg" alt="" width="1280" height="720"><div><h2>Kart Rush</h2><p>Race seven rivals round four tracks. Drift for boosts, grab items and win the Grand Prix.</p><small>1 player or party of 8</small></div></a>
+  <a class="card" href="piano-drop/"><img src="images/piano-drop/1-cover.jpg" alt="" width="1280" height="720"><div><h2>Piano Drop</h2><p>Hit the falling tiles before they slip past. Real tunes, and any keys you like.</p><small>1 player</small></div></a>
+  <a class="card" href="car-soccer/"><img src="images/car-soccer/1-cover.jpg" alt="" width="1280" height="720"><div><h2>Car Soccer</h2><p>Rocket-powered cars, one giant ball. Boost, jump, flip and score.</p><small>1 player or party of 6</small></div></a>
+  <a class="card" href="paint-blasters/"><img src="images/paint-blasters/1-cover.jpg" alt="" width="1280" height="720"><div><h2>Paint Blasters</h2><p>A fast first-person paint fight with a shop, loadouts and splat replays.</p><small>1 player or party of 8</small></div></a>
+  <a class="card" href="ditch/"><img src="images/ditch/1-cover.jpg" alt="" width="1280" height="720"><div><h2>Ditch</h2><p>A colourful card battle. Match it, pile it on, and get rid of every card first.</p><small>1 player or party of 6</small></div></a>
+  <a class="card" href="random-mini-golf/"><img src="images/random-mini-golf/1-cover.jpg" alt="" width="1280" height="720"><div><h2>Random Mini Golf</h2><p>Nine random holes every round, in seven bright worlds.</p><small>1 player or party of 6</small></div></a>
+</main>
+<footer>Made by <a href="https://mas0ng.com">mas0ng.com</a> · <a href="https://github.com/mas0ng/browser-games">Source on GitHub</a></footer>
+</body>
+</html>

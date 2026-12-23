@@ -1,0 +1,29 @@
+name = "browser-games-party"
+main = "worker.js"
+compatibility_date = "2026-09-10"
+workers_dev = true
+
+# The address of YOUR copy of the site: no path and no slash at the end.
+# Separate several with commas, for example "https://your-name.github.io,https://games.example.com".
+[vars]
+ALLOWED_ORIGINS = "https://your-name.github.io"
+
+# One kind of room per game.
+[durable_objects]
+bindings = [
+  { name = "KARTS", class_name = "KartsRoom" },
+  { name = "CARS", class_name = "CarsRoom" },
+  { name = "PAINT", class_name = "PaintRoom" },
+  { name = "DITCH", class_name = "DitchRoom" },
+  { name = "GOLF", class_name = "GolfRoom" },
+]
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["KartsRoom", "CarsRoom", "PaintRoom", "DitchRoom", "GolfRoom"]
+
+# How many times one address can create or join a party each minute. Raise it if a whole school or office shares one.
+[[ratelimits]]
+name = "JOIN_LIMIT"
+namespace_id = "1001"
+simple = { limit = 60, period = 60 }

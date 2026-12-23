@@ -1,0 +1,41 @@
+/* Wide screens for landscape: a menu down the left, one wide drawer beside it, and a full-width party room. */
+.lounge{position:absolute;inset:0;display:grid;grid-template:auto minmax(0,1fr) auto/300px minmax(0,1fr);gap:12px 26px;padding:22px 30px 18px;overflow:auto}
+.lounge header{grid-column:1/-1;padding-right:90px}.lounge h1{font-weight:900;font-size:clamp(40px,8.4vh,68px);line-height:1}
+.stack{display:grid;gap:9px;align-content:start}
+.stack button{position:relative;display:grid;align-content:center;min-height:52px;padding:6px 22px;text-align:left;font-size:19px;font-weight:850;border-radius:var(--round-s);background:var(--navb);color:var(--navc);transition:transform .14s,background .14s}
+.stack button:hover{transform:translateX(7px)}.stack button.on{background:var(--navon);color:var(--navonc)}
+.stack .main{min-height:92px;font-size:36px;line-height:1.1;background:var(--go);color:var(--go-ink)}.stack .main small{font-size:13px;font-weight:750;opacity:.85}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px}.stack .duo{gap:9px}.stack .duo button{min-height:44px;font-size:15px;padding:4px 16px}
+.drawer{align-self:start;width:min(760px,100%);padding:22px 24px;border-radius:var(--round);background:var(--panel);animation:slidein .22s cubic-bezier(.2,.9,.3,1)}
+.drawer.low{align-self:end;justify-self:stretch;width:auto}
+.drawer h2{font-size:24px;font-weight:900;margin-bottom:14px}.drawer .field:last-child{margin-bottom:0}
+.lounge footer{grid-column:1/-1;color:var(--soft);font-size:13px;font-weight:650}
+.pgrid{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:end}.pcol .field{margin-bottom:10px}.or{align-self:center;color:var(--soft);font-weight:800}
+.picks{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px;margin-bottom:16px}
+.picks button{min-height:84px;padding:10px 14px;border-radius:var(--round-s);background:#ffffff14;border:3px solid transparent;text-align:left;font-size:22px;font-weight:900}.picks button small{display:block;font-size:12.5px;font-weight:650;opacity:.8;line-height:1.35;margin-top:2px}
+.picks button:hover{background:#ffffff24}.picks button.on{border-color:var(--pick,#ffd23f);background:#ffffff2b}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.room{position:absolute;inset:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;gap:14px;padding:20px 30px 18px;overflow:auto;background:var(--roombg)}
+.room header{display:flex;align-items:center;gap:26px;padding-right:90px}.room h1{font-size:38px;font-weight:900;line-height:1}.room header p{color:var(--soft);font-weight:650}
+.codes{display:flex;align-items:center;gap:6px;margin-left:auto;padding:8px 14px;border-radius:16px;background:var(--panel)}.codes span,.codes em{font-style:normal;font-size:13px;font-weight:750;color:var(--soft);margin-right:6px}.codes em{margin:0 0 0 8px;text-decoration:underline;text-underline-offset:3px}
+.codes b{display:grid;place-items:center;width:40px;height:48px;border-radius:10px;background:#fff;color:#14182e;font-size:27px;font-weight:900}
+.camps{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:center;min-height:0}.camps.one{grid-template-columns:1fr}
+.camp{display:grid;grid-template-rows:auto minmax(0,1fr);gap:8px;height:100%;min-height:170px;max-height:330px;padding:12px 14px 14px;border-radius:var(--round);background:linear-gradient(color-mix(in srgb,var(--t) 62%,transparent),color-mix(in srgb,var(--t) 20%,transparent))}
+.camp h3{display:flex;justify-content:space-between;font-size:20px;font-weight:900;color:#fff}.seats{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:10px;min-height:0}
+.seat{position:relative;display:grid;grid-template-rows:minmax(0,1fr) auto auto;justify-items:center;min-width:0;padding:8px 6px 10px;border-radius:16px;background:#0a0f2b8f;color:#fff;text-align:center}
+.seat img,.seat svg.face{width:100%;height:100%;min-height:0;object-fit:contain}.seat b{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:16px;font-weight:850}.seat em{min-height:18px;font-style:normal;font-size:12.5px;font-weight:700;opacity:.85}
+.seat.me{box-shadow:inset 0 0 0 3px #ffd23f}.seat.free{grid-template-rows:1fr;align-items:center;background:#0a0f2b40;border:2px dashed #ffffff40}.seat.free b{opacity:.75;font-weight:700;font-size:14px}
+.seat>button{position:absolute!important;right:6px;top:6px}
+.versus{font-size:30px;font-weight:900}
+.optbar{display:flex;gap:18px;padding:14px 18px;border-radius:var(--round);background:var(--panel)}.optbar .field{flex:1;min-width:0;margin:0}.optbar .wide2{flex:1.5}
+.room footer{display:flex;gap:12px;align-items:center}.room footer .btn{width:auto;min-width:150px}.room footer .btn.start{margin-left:auto;min-width:280px;min-height:58px;font-size:22px}.room footer .note{margin:0 0 0 auto;font-size:16px;font-weight:700}
+.sheet .panel.land{width:min(900px,100%)}.sheet .panel.land h2{text-align:left}
+.halves{display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:start}.halves .stack{align-content:start}
+.land .keys{grid-template-columns:auto 1fr auto 1fr;gap:10px 16px;margin:14px 0}
+/* changeable controls */
+.binds{display:grid;grid-template-columns:repeat(auto-fit,minmax(272px,1fr));gap:7px 26px}.binds>div{display:grid;grid-template-columns:minmax(0,1fr) 88px 88px;gap:6px;align-items:center;font-size:14px;font-weight:700}
+.binds button{min-height:36px;padding:2px 5px;border-radius:9px;background:color-mix(in srgb,currentColor 12%,transparent);border:2px solid color-mix(in srgb,currentColor 16%,transparent);font-size:13px;font-weight:850;line-height:1.1}.binds button:hover{border-color:currentColor}.binds .none{opacity:.5;font-weight:650}.binds .wait{background:#ffd23f;color:#1a1f3a;border-color:#ffd23f;opacity:1}
+.bindfoot{display:flex;gap:18px;align-items:center;justify-content:space-between;margin-top:12px}.bindfoot .note{margin:0}.bindfoot .btn{flex:none;width:auto}
+@keyframes slidein{from{opacity:0;transform:translateX(-18px)}}
+@media (max-height:680px){.lounge{padding:16px 26px 12px}.stack .main{min-height:78px;font-size:31px}.stack button{min-height:46px}.drawer{padding:16px 20px}.picks button{min-height:70px}.room{padding:14px 26px;gap:10px}}
+@media (max-width:820px){.lounge{grid-template-columns:1fr;grid-template-rows:none}.pgrid,.three,.halves{grid-template-columns:1fr}.camps{grid-template-columns:1fr}.versus{display:none}.optbar{flex-wrap:wrap}.optbar .field{flex:1 1 40%}.land .keys{grid-template-columns:auto 1fr}}
